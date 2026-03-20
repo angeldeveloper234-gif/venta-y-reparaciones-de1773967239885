@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { config } from '@/config';
 
 export const StickyCallBar: React.FC = () => {
-    const { phone, whatsapp } = config.contactInfo ? { phone: config.contactInfo.phone, whatsapp: config.demoUser.whatsapp } : { phone: config.demoUser.whatsapp, whatsapp: config.demoUser.whatsapp };
+    const { phone, whatsapp } = config.contact ? { phone: config.contact.phone, whatsapp: config.demoUser.whatsapp } : { phone: config.demoUser.whatsapp, whatsapp: config.demoUser.whatsapp };
     
     return (
         <motion.div
